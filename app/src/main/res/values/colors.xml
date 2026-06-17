@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="primary">#1E88E5</color>
+    <color name="primaryDark">#1565C0</color>
+    <color name="accent">#00BCD4</color>
+
+    <color name="tabCheck">#1E88E5</color>
+    <color name="tabDefault">#75000000</color>
+
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="textHint">#BDBDBD</color>
+
+    <color name="divider">#E0E0E0</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="pageBackground">#F5F5F5</color>
+
+    <color name="likeRed">#E53935</color>
+    <color name="successGreen">#43A047</color>
+</resources>

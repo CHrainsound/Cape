@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Cape" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+    </style>
+
+    <color name="colorPrimary">#1E88E5</color>
+    <color name="tabDefault">#80FFFFFF</color>
+    <color name="backgroundMain">#121212</color>
+    <color name="backgroundTab">#1E1E1E</color>
+    <color name="cardBackground">#1E1E1E</color>
+    <color name="textPrimary">#E0E0E0</color>
+    <color name="textSecondary">#9E9E9E</color>
+    <color name="divider">#333333</color>
+</resources>
